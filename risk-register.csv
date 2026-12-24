@@ -1,0 +1,11 @@
+Risk_ID,Scenario,Asset,HIPAA_Reference,Likelihood_1to5,Impact_1to5,Score,Rating,Assumed_Current_Control,Planned_Treatment,Owner
+R-001,Medic leaves a charting session open to run to patient PT-001,Shared exam room workstation,45 CFR 164.310(b); 164.312(a)(2)(iii),4,4,16,High,Manual screen lock,Auto lock after short idle time; fast badge or PIN unlock,Clinic Manager
+R-002,Staff share one EHR login during a busy shift,EHR,164.312(a)(2)(i); 164.312(b),4,4,16,High,Verbal policy only,Unique accounts; monthly audit log review,IT Lead
+R-003,Front desk clerk can open clinical notes while booking patient PT-002,EHR roles,164.308(a)(4); 164.312(a)(1),3,3,9,Medium,Same role for all staff,Role based access; quarterly access review,Privacy Officer
+R-004,Lab result for patient PT-003 is faxed to the wrong employer,Fax workflow,164.530(c); 164.400-414,3,4,12,Medium,Cover sheet,Preset numbers; second person check; breach assessment procedure,Privacy Officer
+R-005,EHR goes down at 0730 with a full waiting room,EHR availability,164.308(a)(7),3,4,12,Medium,No written downtime procedure,Downtime SOP with paper forms and chart reconciliation,Clinic Manager
+R-006,Unencrypted laptop is lost after an on-site driver screening,Field laptop,164.310(d)(1); 164.312(a)(2)(iv),3,5,15,High,Windows password,Full disk encryption; device inventory; remote wipe,IT Lead
+R-007,Staff member enters EHR password on a phishing page,Email and EHR accounts,164.308(a)(5); 164.312(d),4,5,20,High,Annual awareness slide deck,Multi factor authentication; short recurring phishing training,IT Lead
+R-008,Departed employee still has an active account,User accounts,164.308(a)(3)(ii)(C),3,4,12,Medium,Ad hoc removal,Same day offboarding checklist; monthly account reconciliation,Clinic Manager
+R-009,Billing vendor receives patient data with no business associate agreement,Third party billing,164.308(b); 164.314(a),2,5,10,Medium,Service contract only,Signed agreement before data transfer; yearly vendor review,Privacy Officer
+R-010,Backups fail silently and a restore is needed after ransomware,Backup system,164.308(a)(7)(ii)(A)-(B),3,5,15,High,Nightly job never test restored,Backup failure alerts; quarterly restore test; offline copy,IT Lead
