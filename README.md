@@ -20,6 +20,9 @@ room.
 | --- | --- |
 | `risk-register.csv` | 10 risks with HIPAA references, inherent likelihood/impact/score/rating, assumed current controls, planned treatment, and owners. |
 | `SOP-R005-ehr-downtime-lone-star-clinic.md` | Draft v0.1 EHR downtime SOP for `R-005`, covering roles, the 10-minute declaration trigger, the 0730 walk-in surge, paper documentation, chart reconciliation, form accountability, testing, and evidence. |
+| `exercises/R005-ehr-downtime-tabletop.md` | Paper tabletop run for the 0730 outage, with timed steps, what broke, and corrective actions. |
+| `access-reviews/R003-access-review.md` | Role-based access review for front desk, medic, and billing, plus the shared-login finding. |
+| `incidents/R004-fax-wrong-employer.md` | Fax misdirected to the wrong employer, with containment, risk assessment, notification, and corrective actions. |
 
 ## Top risks
 
@@ -64,13 +67,12 @@ cannot wait. It specifies:
 The SOP's time limits are clinic policy, not HIPAA requirements. It references
 45 CFR § 164.308(a)(7) and emergency mode operation.
 
-## Status and next artifacts
+## Status
 
 - Risk register: complete for this fictional scenario.
 - R-005 SOP: draft v0.1.
-- R-005 tabletop: next artifact; run the 0730 outage on paper, time each step, and
-  record what broke.
-- R-003 access review: next artifact; document front desk, medic, and billing roles.
-- R-004 fax incident: next artifact; walk the wrong-employer fax through containment,
-  assessment, and notification.
-- Texas/proposed-rule crosswalk: last, after source-checking the applicable rule text.
+- R-005 tabletop: complete paper run; findings and corrective actions documented.
+- R-003 access review: complete for front desk, medic, and billing, plus the
+  shared-login finding.
+- R-004 fax incident: complete containment/assessment/notification example.
+- Texas/proposed-rule crosswalk: next, after source-checking the applicable rule text.
