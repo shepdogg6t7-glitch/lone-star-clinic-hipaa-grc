@@ -22,7 +22,7 @@ room.
 | `SOP-R005-ehr-downtime-lone-star-clinic.md` | Draft v0.1 EHR downtime SOP for `R-005`, covering roles, the 10-minute declaration trigger, the 0730 walk-in surge, paper documentation, chart reconciliation, form accountability, testing, and evidence. |
 | `exercises/R005-ehr-downtime-tabletop.md` | Paper tabletop run for the 0730 outage, with timed steps, what broke, and corrective actions. |
 | `access-reviews/R003-access-review.md` | Role-based access review for front desk, medic, and billing, plus the shared-login finding. |
-| `incidents/R004-fax-wrong-employer.md` | Fax misdirected to the wrong employer, with containment, risk assessment, notification, and corrective actions. |
+| `crosswalks/texas-hipaa-crosswalk.md` | Maps each risk to its HIPAA reference, the relevant Texas Health and Safety Code provision, and a 2025 Texas EHR bill crosswalk. |
 
 ## Top risks
 
@@ -75,4 +75,5 @@ The SOP's time limits are clinic policy, not HIPAA requirements. It references
 - R-003 access review: complete for front desk, medic, and billing, plus the
   shared-login finding.
 - R-004 fax incident: complete containment/assessment/notification example.
-- Texas/proposed-rule crosswalk: next, after source-checking the applicable rule text.
+- Texas/proposed-rule crosswalk: complete, mapping each risk to HIPAA and Texas
+  Health and Safety Code Chapter 181, plus a C.S.H.B. 4503 (2025) EHR crosswalk.
